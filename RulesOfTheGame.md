@@ -1,6 +1,6 @@
 ## Rules of the Game Variant
 
-The rules of the typical Chutes & Ladders game are for small children and don't require any actual decisions to be made. We are using a variant of the normal rules that require some decisions be made whenever there a multple legal endpoints that a starting point and spin combination allow a player to end up on.
+The rules of the typical Chutes & Ladders game are for small children and don't require any actual decisions to be made. We are using a variant of the normal rules that require some decisions be made whenever there are multple legal endpoints that a starting point and spin combination allow a player to end up on.
 
 * For 2-6 Players
 * All players start at same space
