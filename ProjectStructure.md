@@ -1,5 +1,7 @@
 ## Project Structure
 
+The solution, *Simulation.sln*, contains 4 major project types. These are the console application, the common library, the GamePlay library, and the Strategy libraries.
+
 ### Chute
 A console application (*Chute.exe*) that executes the various demos in the solution.  Uncomment each demo individually in the Main method and then run the project to execute the demo.  The demos are store in extension methods that extend the *GameBoard* object and are ordered by where they fit in the [Developer's Survey of AI Methods]() presentation.
 
@@ -14,5 +16,14 @@ A common library used by all projects in the solution. This project holds the En
 
 
 ### ChutesAndLadders.GamePlay
+This library contains the objects that perform the simulations. There are 3 primary entry points in this library:
+
+* **Game** - This object represents a single game of Chutes & Ladders played using the [[variant rules|RulesOfTheGame]]. This object holds a collection of *player* objects, each of which implements its own strategy AI.
+
+* **Simulation** - This object represents a collection of games all played using the same group of players. The number of wins forf each player is tracked.
+
+* **SimulationCollection** - This object represents a collection of simulations executed in parallel, each using a different order of players. The intent is to eliminate the advantage of having one player go 1st all of the time so that we can get an accurate picture of how well a particular strategy works.
 
 ### ChutesAndLadders.Strategy.XXXXX
+
+*Content coming soon*
