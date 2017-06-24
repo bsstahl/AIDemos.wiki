@@ -24,6 +24,33 @@ This library contains the objects that perform the simulations. There are 3 prim
 
 * **SimulationCollection** - This object represents a collection of simulations executed in parallel, each using a different order of players. The intent is to eliminate the advantage of having one player go 1st all of the time so that we can get an accurate picture of how well a particular strategy works.
 
-### ChutesAndLadders.Strategy.XXXXX
+### ChutesAndLadders.Strategy Libraries
+These libraries contains the various strategy implementations. Each strategy is an Artificial Intelligence that must decide which of the options available should be chosen.  The choices are based on the current location on the board and the value of the spin for the player during the current turn.  A strategy implementation is required to implement the *IGameStrategy* interface from the *ChutesAndLadders.Common* library.
 
-*Content coming soon*
+### Logic-Based AIs
+
+##### ChutesAndLadders.Strategy.Greedy
+This library contains a strategy AI that uses a greedy heursitic to decide on the best move to make. The algorithm takes the list of possible endpoints supplied by the game engine and selects the largest number (the number closest in value to 100).
+
+##### ChutesAndLadders.Strategy.AggressivelyBad
+This AI uses the opposite of the *ChutesAndLadders.Strategy.Greedy* library's strategy by selecting the smallest number from the list of valid endpoints. This strategy was used to prove-out the *Greedy* strategy by giving it an opponent to play against win an inferior strategy.  Be aware that it is likely that this strategy will never finish since it is always trying to move away from the finish line. As such, a game played by players using only this strategy might never finish.
+
+##### ChutesAndLadders.Strategy.Linear
+The *Linear* AI implementation's strategy is to skip all ladders and chutes, keeping to a path that touches every space on the board.
+
+##### ChutesAndLadders.Strategy.Rules
+This libary contains a rules engine that executes rules to determine what decisions should be made. By itself, it has a default rule that executes a linear strategy so if no additional rules are added, or if no rule exists to handle a particular situation, the decision made will be the same as if the linear strategy was used.  This is also used as the base class for other strategies which add their own rules for gameplay decisions, but always fall back to the linear strategy if no other instructions exist.
+
+##### ChutesAndLadders.Strategy.GreedyRules
+A reimplementation of the greedy strategy (described above) using the *ChutesAndLadders.Strategy.Rules* engine.
+
+##### ChutesAndLadders.Strategy.TakeAllLadders
+A rules engine implementation of a strategy that takes all ladders and skips all chutes. Multiple rules are created for each ladder that represents all of the possible combinations of starting-point and spin from which that ladder can be taken.
+
+### Probabilistic/Learning AIs
+##### ChutesAndLadders.Strategy.Genetic
+This strategy takes a collection of *chromosomes* that represent all of the possible actions that can be taken and the conditions under which the should be taken, and translates them into rules that are processed by the *ChutesAndLadders.Strategy.Rules* engine. The *chromosomes* can be copied into future generations and mutated into new strategy "species".
+
+### Optimization/Search AIs
+##### ChutesAndLadders.Strategy.ShortestPath
+This libary uses [Dynamic Programming](http://www.cognitiveinheritance.com/post/A-Software-Developers-View-of-Dynamic-Programming.aspx) to calculate the shortest distance from each space on the game board to the end (space 100).  When a decision is required, this AI choses the space that is the shortest distance from the end of the board (closest to winning).  This space will often, but not always be the same as the space chosen by the Greedy algorithm.
