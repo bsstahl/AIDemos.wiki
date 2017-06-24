@@ -11,4 +11,4 @@ The rules of the typical Chutes & Ladders game are for small children and don't 
 * If a player can move the correct number of spaces, that move must be made
 * If a player can't move the correct number of spaces, his/her turn is skipped
 
-## [[Next (Project Structure) -->|Project Structure]]
+## [[Next (Project Structure) -->|ProjectStructure]]
