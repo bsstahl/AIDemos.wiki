@@ -2,3 +2,6 @@
 
 ### [[Chutes & Ladders|ChutesAndLadders]]
 A demonstration of a variety of AI techniques used to create different strategies for playing a variant of the Chutes & Ladders board game.
+
+### [[Hybrid Conference Scheduler|HybridConferenceScheduler]]
+A demonstration of an AI solution that is a Hybrid of Optimization and Logical techniques. This allows the AI to not only find the best possible solution, it can provide details as to why that solution was selected.
