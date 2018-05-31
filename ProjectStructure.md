@@ -14,6 +14,8 @@ A common library used by all projects in the solution. This project holds the En
 
 * **GameSituation** - An object that represents the current status of the game for a specific player.  The object holds the player's current location on the board, the value of the player's current spin, a collection of legal endpoints that the strategy can chose from, and a list of the locations of all players as of that moment (including the current player).  The locatons of the other players is not currently used in these demos but is made available for [[future opportunities|Opportunities]].
 
+![Chutes & Ladders Project Structure](.\images\ChutesAndLadders-ProjectStructure.png)
+
 
 ### ChutesAndLadders.GamePlay
 This library contains the objects that perform the simulations. There are 3 primary entry points in this library:
