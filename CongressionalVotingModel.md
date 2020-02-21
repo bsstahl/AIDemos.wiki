@@ -7,7 +7,7 @@ democrat,y,y,y,n,y,y,n,n,n,n,y,?,y,y,y,y
 
 The goal of the model is to predict the political party of the voter, based on his or her votes on these 16 issues. A simple structure is used for this tooling: 16 input nodes (1 for each vote), 1 output node to represent the political party of the voter, and 16 edges to connect the inputs to the output. No hidden layers are used in this implementation.
 
-![Congressional Voting Model](images/Voter Network Diagram - 673x800.png)
+![Congressional Voting Model](images/VoterNetworkDiagram-673x800.png)
 
 The model is trained by taking a 75% sample of the data and using the [[Amoeba Optimization|AmoebaOptimization]] method to find the weights and biases in the model that minimize the error between the predicted values and the actual values. This *Error Function* uses the sum of the squares of all the errors piped through the *Activation Function* to produce an ouput between 0 and 1.
 
