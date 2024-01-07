@@ -1,5 +1,8 @@
 ## Available Code Demos
 
+### &#x26A1; NEW &#x26A1; [[Embeddings|Embeddings]]
+A set of demos showcasing the flexibility and intricacy of GPT Embeddings (`text-embedding-ada-002`)
+
 ### [[Chutes & Ladders|ChutesAndLadders]]
 A demonstration of a variety of AI techniques used to create different strategies for playing a variant of the Chutes & Ladders board game.
 
