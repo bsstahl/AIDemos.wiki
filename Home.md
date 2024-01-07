@@ -1,6 +1,6 @@
 ## Available Code Demos
 
-### &#x26A1; NEW &#x26A1; [[Embeddings|Embeddings]]
+### [[Embeddings|Embeddings]] &#x26A1; NEW &#x26A1;
 A set of demos showcasing the flexibility and intricacy of GPT Embeddings (`text-embedding-ada-002`)
 
 ### [[Chutes & Ladders|ChutesAndLadders]]
