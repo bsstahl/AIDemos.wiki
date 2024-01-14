@@ -1,6 +1,6 @@
 ## Embeddings Math Demos
 
-A set of demos showcasing how performing mathematical operations on embeddings can be used to reason about the relationships between words and phrases.
+A set of [XUnit tests](https://github.com/bsstahl/AIDemos/blob/master/Embeddings/ADA2.Embeddings.Test/MathTests.cs) showcasing how performing mathematical operations on embeddings can be used to reason about the relationships between words and phrases.
 
 ### Vector Addition
 
@@ -14,11 +14,11 @@ Note: When performing multiple operations, it is best to only renormalize to uni
 
 ### Vector Negation
 
-The distance from a vector to the negation of that vector is, by definition, always ~2.0. Unfortunately, it is very difficult to reverse the process of embedding to understand what that new vector represents semantically. Based on the results of the [[Distance|EmbeddingsDistance]] demos, it is clear that negation does much more than just create a semantic antonym since "king" and "queen" are actually fairly close in vector space. Two words that have that type of antoymn relationship are usually related in other ways. For example, both a "king" and a "queen" are monarchs, and are thus nearly synonyms in that context.
+The distance from a vector to the negation of that vector is, by definition, always ~2.0. Unfortunately, it is very difficult to reverse the process of embedding to understand what that new vector represents semantically. Based on the results of the [[Distance|EmbeddingsDistance]] demos, it is clear that negation does much more than just create a semantic antonym since "king" and "queen" are actually fairly close in vector space, most likely because any two words that have that type of antoymn relationship are usually closely related in other ways. For example, both a "king" and a "queen" are monarchs, and are thus nearly synonyms in that context.
 
 ### Subtracting Language Differences
 
-This was an attempt to identify which dimensions of the embedding encoded the language of a particular word or phrase. Unfortunately, nearly all dimensions are changed significantly when translating between English and Spanish, meaning we can't identify specific dimensions that encode language. This is likely to be the same for other aspects of the text such as sarcasm, idiom, proverb, metaphor, etc.
+This test showcases the fact that we cannot identify which dimensions of the embedding encode the language of a particular word or phrase as nearly all dimensions are changed when comparing the embeddings of the same word (havinhg the same meaning) in two different languages. This is likely to be the same for other aspects of the text such as sarcasm, idiom, proverb, metaphor, etc.
 
 ### Mathematical Analogy
 

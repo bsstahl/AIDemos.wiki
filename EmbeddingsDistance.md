@@ -1,6 +1,6 @@
 ## Embeddings Distance Demos
 
-A set of demos showcasing how embeddings represent both semantic and contextual information about words and phrases.
+A set of [XUnit tests](https://github.com/bsstahl/AIDemos/blob/master/Embeddings/ADA2.Embeddings.Test/DistanceTests.cs) showcasing how embeddings represent both semantic and contextual information about words and phrases.
 
 ### Homonyms
 

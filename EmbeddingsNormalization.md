@@ -1,6 +1,6 @@
 ## Embeddings Normalization Demos
 
-Demonstrates how unstructured data can be classified &amp; normalized using embeddings models. This can be used to validate both inputs and outputs. That is, these demos show how user input can be classified, but it can also be used to constrain system output, perhaps coming from an LLM like GPT, into a set of known valid outputs.
+A set of [XUnit tests](https://github.com/bsstahl/AIDemos/blob/master/Embeddings/ADA2.Embeddings.Test/NormalizationTests.cs) that demonstrate how unstructured data can be classified &amp; normalized using embeddings models. This can be used to validate both inputs and outputs. That is, these demos show how user input can be classified, but it can also be used to constrain system output, perhaps coming from an LLM like GPT, into a set of known valid outputs.
 
 ### Normalizing Free-Text Input to a Text Adventure Game
 
