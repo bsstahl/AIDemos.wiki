@@ -4,9 +4,9 @@ A set of [XUnit tests](https://github.com/bsstahl/AIDemos/blob/master/Embeddings
 
 ### Homonyms
 
-Embeddings encode some of the context of the text, so homonyms do not generally have the same embedding values and will be closer in the embedding space to their respective meanings. In this example, "I'm getting new RAM for my PC" is close to "Memory", while "I'm going to pull my boat with my Ram" is close to "Truck" and "I'm getting a ram and a ewe" is close to "goat". 
+Embeddings encode some of the context of the text, so words that are homonyms ("Ram" the animal and "Ram" the truck) do not generally have the same embedding values and will be closer in the embedding space to their respective meanings. In this example, "I'm getting new RAM for my PC" has an embedding close to "Memory", while "I'm going to pull my boat with my Ram" has an embedding close to "Truck" and "I'm getting a ram and a ewe" has an embedding close to "goat". 
 
-Interestingly, "I'm getting a new ram", which could conceivably be any of the 3, but seems to be a better fit to "Truck" or "Goat", is actually closest to "Memory", exposing the technical bias inherent in the model.
+Interestingly, "I'm getting a new ram", which could conceivably be referring to any of the three meanings, aligns most closely with "Memory" in the model's embedding space. This exposes a potential bias in the model, likely resulting from the training data it was provided. Since the model was trained by technical people, predominantly on documents from the Internet which are often technical, it might be more inclined to associate 'ram' with computer memory rather than a truck or a male sheep. This highlights the importance of diverse and representative training data in machine learning.
 
 ### Idioms
 
