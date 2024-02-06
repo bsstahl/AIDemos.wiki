@@ -3,6 +3,9 @@
 ### [[Embeddings|Embeddings]] &#x26A1; NEW &#x26A1;
 A set of demos showcasing the flexibility and intricacy of GPT Embeddings using the `text-embedding-ada-002` model.
 
+### Tokenization &#x26A1; NEW &#x26A1;
+A sample `cl100k` tokenizer, of the type used to encode text prior to processing by GPT models. This implementation was built in a way that it makes it easier to understand what is happening during the tokenization process. As such, it is wildly inefficient and should not be considered for use in production. Please use [SharpToken](https://github.com/dmitry-brazhenko/SharpToken) or [TikTokenSharp](https://github.com/aiqinxuancai/TiktokenSharp) for production applications.
+
 ### [[Chutes & Ladders|ChutesAndLadders]]
 A demonstration of a variety of AI techniques used to create different strategies for playing a variant of the Chutes & Ladders board game.
 
