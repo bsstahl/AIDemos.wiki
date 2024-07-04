@@ -16,4 +16,4 @@ A demonstration of an AI solution that is a Hybrid of Optimization and Logical t
 A demonstration of using an alternative optimization mechanism to train an ML model. In this case, we use the bio-inspired Amoeba Optimization method to train a model that predicts the political party of a congressperson based on his or her pattern of voting.
 
 ### [[Retrieval Augmented Generation|Rag]] &#x1F477; WIP &#x1F477;
-Demos showcasing the process of [Retrieval Augmented Generation](https://github.com/bsstahl/AIDemos/blob/master/Rag/RAGDemo.sln).
+Demos showcasing the process of [Retrieval Augmented Generation](https://github.com/bsstahl/AIDemos/blob/master/RAG/RagDemo.sln).
