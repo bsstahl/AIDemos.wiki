@@ -4,4 +4,4 @@
 
 The most interesting part of this model is how the relationship between complexity and maintainability is managed. Since maintainability is inversely proportional to complexity, we chose to normalize the complexity input values by inverting and scaling them appropriately. In models being trained, we might allow the training process to determine this relationship.
 
-![2-Input Perceptron](/images/AI%20Models%20-%202%20Input%20Linear%20-%201280x720.png)
+![2-Input Perceptron](images/AI%20Models%20-%202%20Input%20Linear%20-%201280x720.png)
