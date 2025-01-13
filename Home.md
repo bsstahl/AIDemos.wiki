@@ -1,9 +1,13 @@
 ## Available Code Demos
 
-### [[Embeddings|Embeddings]] &#x26A1; NEW &#x26A1;
-A set of demos showcasing the flexibility and intricacy of GPT Embeddings using the `text-embedding-ada-002` model.
+### [[Crafting AI|CraftingAI]] &#x26A1; NEW &#x26A1;
+Demo code illustrating the concepts underlying Machine Learning models, particularly neural networks. 
+Note: these models perform iterative calculations rather than matrix operations to illustrate the underlying concepts, they are not intended for use in production.
 
-### Tokenization &#x26A1; NEW &#x26A1;
+### [[Embeddings|Embeddings]]
+A set of demos showcasing the flexibility, intricacy, and some of the biases of GPT Embeddings using the `text-embedding-ada-002` model.
+
+### Tokenization
 A sample [cl100k Tokenizer](https://github.com/bsstahl/AIDemos/blob/master/Tokenizer/Tokenizer/Model.cs), of the type used to encode text prior to processing by GPT models. This implementation was built in a way that it makes it easier to understand what is happening during the tokenization process. As such, it is wildly inefficient and should not be considered for use in production. Please use [SharpToken](https://github.com/dmitry-brazhenko/SharpToken) or [TikTokenSharp](https://github.com/aiqinxuancai/TiktokenSharp) for .NET production applications.
 
 ### [[Chutes & Ladders|ChutesAndLadders]]
