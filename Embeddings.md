@@ -6,6 +6,8 @@ All of these demos come in the form of XUnit tests.  To run them, open the `Embe
 
 **Note:** These demos will run without the need for an Azure account because all of the specified embeddings have been cached in the `ADA2.Client.Entities.EmbeddingCache` provider. Any changes to the words or phrases that need to be embedded will require access to an Azure OpenAI service deployment. See [[Configuring the OpenAI Service|ConfiguringOpenAIService]] for more information.
 
+For a local, non-cached embeddings workflow that compares sentence similarity to reason about chunk boundaries, see [[Chunking|Chunking]].
+
 ### [[Distance Demos|EmbeddingsDistance]]
 
 Demonstrates how embeddings encode both semantic and contextual information of words and phrases.

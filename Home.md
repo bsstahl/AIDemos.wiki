@@ -7,6 +7,9 @@ Note: these models perform iterative calculations rather than matrix operations 
 ### [[Embeddings|Embeddings]]
 A set of demos showcasing the flexibility, intricacy, and some of the biases of GPT Embeddings using the `text-embedding-ada-002` model.
 
+### [[Chunking|Chunking]]
+A demo that uses local embeddings to compare sentence similarity and infer likely chunk boundaries.
+
 ### Tokenization
 A sample [cl100k Tokenizer](https://github.com/bsstahl/AIDemos/blob/master/Tokenizer/Tokenizer/Model.cs), of the type used to encode text prior to processing by GPT models. This implementation was built in a way that it makes it easier to understand what is happening during the tokenization process. As such, it is wildly inefficient and should not be considered for use in production. Please use [SharpToken](https://github.com/dmitry-brazhenko/SharpToken) or [TikTokenSharp](https://github.com/aiqinxuancai/TiktokenSharp) for .NET production applications.
 
