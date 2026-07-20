@@ -25,7 +25,7 @@ A demonstration of a variety of AI techniques used to create different strategie
 
 A demonstration of an AI solution that is a Hybrid of Optimization and Logical techniques. This allows the AI to not only find the best possible solution, it can provide details as to why that solution was selected.
 
-### [[Linear Programming - Pete's Pottery Paradise|LinearProgramming]]
+### [[Linear Programming with Google OR-Tools|LinearProgramming]]
 
 A demonstration of using Google OR-Tools to solve a Linear Programming production optimization problem. In this case, the model determines the mix of small and large vases that maximizes revenue while staying within clay and glaze inventory constraints.
 
