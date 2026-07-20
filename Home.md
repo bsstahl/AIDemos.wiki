@@ -25,6 +25,10 @@ A demonstration of a variety of AI techniques used to create different strategie
 
 A demonstration of an AI solution that is a Hybrid of Optimization and Logical techniques. This allows the AI to not only find the best possible solution, it can provide details as to why that solution was selected.
 
+### [[Linear Classification — 20 Questions Demo|LinearClassification]]
+
+A demonstration of linear classification via a binary decision tree. The program plays a "20 Questions"-style guessing game, learning from mistakes by growing the tree with new question nodes and persisting the trained model to JSON.
+
 ### [[Linear Programming with Google OR-Tools|LinearProgramming]]
 
 A demonstration of using Google OR-Tools to solve a Linear Programming production optimization problem. In this case, the model determines the mix of small and large vases that maximizes revenue while staying within clay and glaze inventory constraints.
