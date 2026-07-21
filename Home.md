@@ -37,6 +37,10 @@ A demonstration of using Google OR-Tools to solve a Linear Programming productio
 
 A demonstration of using an alternative optimization mechanism to train an ML model. In this case, we use the bio-inspired Amoeba Optimization method to train a model that predicts the political party of a congressperson based on his or her pattern of voting.
 
+### [[Axiom Clustering (k-Means)|Clustering]]
+
+A demonstration of k-Means clustering over 768-dimensional axiom embeddings, including Silhouette, Davies-Bouldin, and Calinski-Harabasz quality scores to compare cluster fit.
+
 ### [[Retrieval Augmented Generation|Rag]] &#x1F477; WIP &#x1F477;
 
 Demos showcasing the process of [Retrieval Augmented Generation](https://github.com/bsstahl/AIDemos/tree/master/RAG/Beary).
