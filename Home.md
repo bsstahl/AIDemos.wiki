@@ -17,6 +17,10 @@ A demo that uses local embeddings to compare sentence similarity and infer likel
 
 A demo illustrating how GPT-style tokenization works with a clarity-first `cl100k` tokenizer implementation.
 
+### [[Genetic Distance|GeneticDistance]]
+
+A demo showing the use of a genetic algorithm, along with embeddings and vector search, to identify words and phrases that are distant in lexical space.
+
 ### [[Chutes & Ladders|ChutesAndLadders]]
 
 A demonstration of a variety of AI techniques used to create different strategies for playing a variant of the Chutes & Ladders board game.
