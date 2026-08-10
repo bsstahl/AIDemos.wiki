@@ -31,3 +31,7 @@ Demonstrates how embeddings models can be used to detect the polarity of text.
 ### [[Sentiment Analysis|EmbeddingsSentimentAnalysis]]
 
 Demonstrates how embeddings models can be used to perform sentiment analysis.
+
+### [[Semantic Similarity|SemanticSimilarity]]
+
+Demonstrates how embeddings models can be used to compare sentence similarity and identify cohesive chunks of related text.

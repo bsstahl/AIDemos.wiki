@@ -13,6 +13,10 @@ A set of demos showcasing the flexibility, intricacy, and some of the biases of 
 
 A demo that uses local embeddings to compare sentence similarity and infer likely chunk boundaries.
 
+### [[Semantic Similarity|SemanticSimilarity]]
+
+A demo that uses local embeddings to compare a fixed set of sentences, compute cosine similarity and cosine distance, and use those scores to choose cohesive sentence chunks.
+
 ### [[Tokenization|Tokenization]]
 
 A demo illustrating how GPT-style tokenization works with a clarity-first `cl100k` tokenizer implementation.
